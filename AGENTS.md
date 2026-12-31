@@ -1,0 +1,3 @@
+This is an Android-only Flutter game inspired by Total War: chess pieces fight on chessboard battlefields. The strategic systems around those battles are undecided; do not treat provinces, recruitment, economy, or other campaign mechanics as approved requirements without asking the user. Do not restore Linux or web targets.
+
+Keep all battlefield prototypes in the style of chess. Use square-grid boards, recognizable chess pieces and movement, alternating turns, and tactics such as forks, pins, and control of squares. Terrain and victory conditions can vary while keeping the game recognizable as chess.
