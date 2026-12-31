@@ -19,6 +19,23 @@ adb install -r build/app/outputs/flutter-apk/app-release.apk
 Android builds target Java/Kotlin 21 and need a full JDK 21 or compatible
 newer JDK (not a JRE-only install).
 
+## Download and rebuild
+
+Clone the private repository (GitHub access is required):
+
+```sh
+git clone https://github.com/DicedPingu/ASKAR.git
+cd ASKAR
+flutter pub get
+flutter build apk --release --target-platform android-arm64
+```
+
+The APK is generated at
+`build/app/outputs/flutter-apk/app-release.apk`. Build output, SDK paths, and
+other machine-specific/generated files are intentionally not stored in Git.
+To download a ready-made APK instead of building it, use a GitHub Release if
+one has been published.
+
 ## Test
 
 ```sh
